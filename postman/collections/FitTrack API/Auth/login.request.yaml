@@ -1,0 +1,24 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/auth/login'
+order: 2000
+auth:
+  type: noauth
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "email": "jane@example.com",
+      "password": "secret123"
+    }
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      const json = pm.response.json();
+      if (json && json.data) {
+        pm.environment.set('accessToken', json.data.accessToken);
+        pm.environment.set('refreshToken', json.data.refreshToken);
+      }

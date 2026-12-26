@@ -1,0 +1,14 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/program/update'
+order: 3000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "id": 1,
+      "name": "12 Week Strength Program v2",
+      "description": "Updated progressive strength training"
+    }

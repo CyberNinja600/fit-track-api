@@ -1,0 +1,8 @@
+$kind: http-request
+name: 'delete service provider :id'
+method: DELETE
+url: '{{base_url}}/service-providers/:id'
+order: 5000
+pathVariables:
+  - key: id
+    value: '1'

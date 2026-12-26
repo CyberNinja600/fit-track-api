@@ -1,0 +1,8 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/role-templates?service_provider_id=1'
+order: 1000
+queryParams:
+  - key: service_provider_id
+    value: '1'
+    description: Optional filter by service provider

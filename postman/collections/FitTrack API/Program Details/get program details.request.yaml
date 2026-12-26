@@ -1,0 +1,8 @@
+$kind: http-request
+method: GET
+url: '{{base_url}}/program-details?id=1'
+order: 2000
+queryParams:
+  - key: id
+    value: '1'
+    description: Program details ID

@@ -1,0 +1,13 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/members/assign-trainer'
+order: 6000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "member_id": 1,
+      "trainer_id": 2
+    }

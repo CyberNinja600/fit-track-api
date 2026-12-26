@@ -1,0 +1,21 @@
+$kind: http-request
+name: 'update service provider :id'
+method: PUT
+url: '{{base_url}}/service-providers/:id'
+order: 4000
+pathVariables:
+  - key: id
+    value: '1'
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Iron Gym Updated",
+      "code": "IRONGYM01",
+      "location": "Chittagong",
+      "description": "Updated description",
+      "is_diet_enabled": true,
+      "is_billing_enabled": true
+    }

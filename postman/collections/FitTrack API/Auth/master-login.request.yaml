@@ -1,0 +1,24 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/master-login'
+order: 6000
+auth:
+  type: noauth
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "service_provider_code": "FT-DHK",
+      "username": "abrar"
+    }
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      const json = pm.response.json();
+      if (json && json.data) {
+        pm.environment.set('accessToken', json.data.accessToken);
+        pm.environment.set('refreshToken', json.data.refreshToken);
+      }

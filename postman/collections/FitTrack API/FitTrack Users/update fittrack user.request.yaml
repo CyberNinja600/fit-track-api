@@ -1,0 +1,17 @@
+$kind: http-request
+name: 'update fittrack user :id'
+method: PUT
+url: '{{base_url}}/fittrack-users/:id'
+order: 3000
+pathVariables:
+  - key: id
+    value: '1'
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Admin User Updated",
+      "email": "admin.updated@example.com"
+    }

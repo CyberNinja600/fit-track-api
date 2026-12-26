@@ -1,0 +1,14 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/role-templates'
+order: 2000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "service_provider_id": 1,
+      "name": "Front Desk",
+      "roles": ["manage_members", "view_programs"]
+    }

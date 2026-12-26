@@ -1,0 +1,8 @@
+$kind: http-request
+name: 'get service provider by :id'
+method: GET
+url: '{{base_url}}/service-providers/:id'
+order: 3000
+pathVariables:
+  - key: id
+    value: '1'

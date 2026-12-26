@@ -1,0 +1,12 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/members/remove-from-provider'
+order: 5000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "user_id": 1
+    }

@@ -1,0 +1,17 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/service-providers'
+order: 2000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Iron Gym",
+      "code": "IRONGYM01",
+      "location": "Dhaka",
+      "description": "Full service fitness center",
+      "is_diet_enabled": true,
+      "is_billing_enabled": false
+    }

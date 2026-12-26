@@ -6,7 +6,7 @@ use Closure;
 use Illuminate\Http\Request;
 use Symfony\Component\HttpFoundation\Response;
 
-class TrainerMiddleware
+class EnsureUserNotLocked
 {
     /**
      * Handle an incoming request.
@@ -17,9 +17,9 @@ class TrainerMiddleware
     {
         $user = auth('api')->user();
 
-        if (!$user || $user->role !== 'trainer') {
+        if ($user && $user->is_locked) {
             return response()->json([
-                'message' => 'Only trainers can access this resource.'
+                'message' => 'Your account is locked.',
             ], 403);
         }
 

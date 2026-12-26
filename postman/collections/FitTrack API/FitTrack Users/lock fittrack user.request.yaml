@@ -1,0 +1,8 @@
+$kind: http-request
+name: 'lock fittrack user :id'
+method: POST
+url: '{{base_url}}/fittrack-users/:id/lock'
+order: 5000
+pathVariables:
+  - key: id
+    value: '1'

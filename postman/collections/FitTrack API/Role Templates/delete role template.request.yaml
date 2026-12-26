@@ -1,0 +1,8 @@
+$kind: http-request
+name: 'delete role template :id'
+method: DELETE
+url: '{{base_url}}/role-templates/:id'
+order: 4000
+pathVariables:
+  - key: id
+    value: '1'

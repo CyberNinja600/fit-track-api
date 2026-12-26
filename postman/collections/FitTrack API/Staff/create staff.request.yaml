@@ -1,0 +1,17 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/staff'
+order: 2000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "John Staff",
+      "username": "john_staff",
+      "email": "john.staff@example.com",
+      "password": "secret123",
+      "service_provider_id": 1,
+      "roles": ["receptionist"]
+    }

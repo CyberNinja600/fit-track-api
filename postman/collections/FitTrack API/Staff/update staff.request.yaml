@@ -1,0 +1,19 @@
+$kind: http-request
+name: 'update staff :id'
+method: PUT
+url: '{{base_url}}/staff/:id'
+order: 3000
+pathVariables:
+  - key: id
+    value: '1'
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "John Staff Updated",
+      "email": "john.updated@example.com",
+      "roles": ["receptionist", "manager"],
+      "is_locked": false
+    }

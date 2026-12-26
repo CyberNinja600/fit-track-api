@@ -12,10 +12,10 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('programs', function (Blueprint $table) {
-            $table->id()->primary();
+            $table->id();
             $table->string('name');
-            $table->string('created_by');
-            $table->string('admin');
+            $table->integer('created_by');
+            $table->integer('admin');
             $table->string('enrollment_code')->unique();
             $table->string('description')->nullable();
             $table->timestamps();

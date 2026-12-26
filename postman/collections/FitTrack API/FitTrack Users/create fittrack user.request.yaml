@@ -1,0 +1,15 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/fittrack-users'
+order: 2000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Admin User",
+      "username": "admin_user",
+      "email": "admin@example.com",
+      "password": "secret123"
+    }

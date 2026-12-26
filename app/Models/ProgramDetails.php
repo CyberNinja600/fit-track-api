@@ -11,6 +11,11 @@ class ProgramDetails extends Model
 {
     protected $with = ['program'];
 
+    public function user(): BelongsTo
+    {
+        return $this->belongsTo(User::class);
+    }
+
     public function program(): BelongsTo
     {
         return $this->belongsTo(Program::class);

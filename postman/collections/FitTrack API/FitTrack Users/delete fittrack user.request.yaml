@@ -1,0 +1,8 @@
+$kind: http-request
+name: 'delete fittrack user :id'
+method: DELETE
+url: '{{base_url}}/fittrack-users/:id'
+order: 4000
+pathVariables:
+  - key: id
+    value: '1'

@@ -1,0 +1,18 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/program-details'
+order: 1000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "user_id": 1,
+      "program_id": 1,
+      "start_date": "2026-01-05",
+      "weeks": 12,
+      "program_timeline": "Weeks 1-4 foundation, 5-8 build, 9-12 peak",
+      "user_timeline": "Started on schedule",
+      "completion_status": 0
+    }

@@ -1,0 +1,18 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/auth/register'
+order: 1000
+auth:
+  type: noauth
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Jane Trainer",
+      "username": "jane_trainer",
+      "email": "jane@example.com",
+      "password": "secret123",
+      "role": "trainer"
+    }

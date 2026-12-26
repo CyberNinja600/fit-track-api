@@ -1,0 +1,8 @@
+$kind: http-request
+name: 'lock staff :id'
+method: POST
+url: '{{base_url}}/staff/:id/lock'
+order: 5000
+pathVariables:
+  - key: id
+    value: '1'

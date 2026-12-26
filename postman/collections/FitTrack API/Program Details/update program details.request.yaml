@@ -1,0 +1,15 @@
+$kind: http-request
+method: POST
+url: '{{base_url}}/program-details/update'
+order: 3000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "id": 1,
+      "weeks": 10,
+      "user_timeline": "Week 3 completed",
+      "completion_status": 25.5
+    }
